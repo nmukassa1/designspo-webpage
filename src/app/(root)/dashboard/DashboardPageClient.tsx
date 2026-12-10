@@ -11,7 +11,7 @@ import { EditDrawerProvider } from "@/components/features/dashboard/EditDrawer/E
 
 const EditDrawer = dynamic(
   () => import("@/components/features/dashboard/EditDrawer/EditDrawer"),
-  { ssr: false }
+  { ssr: false },
 );
 
 export default function DashboardPageClient({
@@ -33,7 +33,7 @@ export default function DashboardPageClient({
         <TagProvider initialUserId={initialUserId}>
           <EditDrawerProvider>
             <div id="dashboard" className="pb-8">
-              <div className="mx-auto h-full max-w-7xl px-4 py-6 md:px-6">
+              <div className="h-full px-4 py-6 md:px-6">
                 <h1 className="mb-3 text-balance text-4xl font-bold tracking-tight md:text-6xl">
                   Your design library.
                 </h1>
